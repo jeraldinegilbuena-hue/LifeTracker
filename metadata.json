@@ -1,0 +1,6 @@
+{
+  "name": "Schedule and Budget Tracker",
+  "description": "An application to track your day-to-day schedule, shopping list, and expenses, complete with monthly budget summaries and dynamic charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
